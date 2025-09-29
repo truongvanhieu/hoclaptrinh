@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khóa Học Lập Trình - CodingPro</title>
+    <!-- Tải Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Cấu hình Tailwind và Font Inter -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        :root {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Kích hoạt smooth scrolling khi nhấp vào link neo (#) */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header & Navigation -->
+    <header class="shadow-lg bg-white sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <a href="#" class="text-3xl font-extrabold text-indigo-600 tracking-tight">
+                Coding<span class="text-amber-500">Pro</span>
+            </a>
+            <nav class="hidden md:flex space-x-8 items-center">
+                
+                <!-- Menu Dropdown: KHÓA HỌC -->
+                <div class="relative group">
+                    <button class="text-lg font-medium text-gray-700 hover:text-indigo-600 transition duration-150 py-4 focus:outline-none flex items-center">
+                        Khóa Học
+                        <!-- Icon mũi tên -->
+                        <svg class="ml-1 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <!-- Dropdown Content - Hiển thị khi hover (group-hover) -->
+                    <div id="course-dropdown-menu" class="absolute left-0 top-full mt-0 w-64 bg-white rounded-xl shadow-2xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition duration-300 transform scale-95 group-hover:scale-100 z-50 origin-top-left py-2 border border-gray-100">
+                        <!-- Dropdown items sẽ được chèn vào đây bằng JavaScript -->
+                    </div>
+                </div>
+                
+                <a href="#gioi-thieu" class="text-lg font-medium text-gray-700 hover:text-indigo-600 transition duration-150">Cơ Sở Đào Tạo</a>
+                <a href="#" class="text-lg font-medium text-gray-700 hover:text-indigo-600 transition duration-150">Hỗ Trợ</a>
+            </nav>
+            <button class="md:hidden p-2 text-gray-700 hover:text-indigo-600 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                <!-- Icon Menu -->
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section (Banner) -->
+        <section class="bg-indigo-700 text-white py-16 md:py-24 shadow-xl">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-4 leading-tight">
+                    Khởi Đầu Sự Nghiệp Lập Trình Của Bạn
+                </h1>
+                <p class="text-xl sm:text-2xl font-light mb-8 opacity-90">
+                    Nền tảng vững chắc, dự án thực tế, và cơ hội việc làm rộng mở.
+                </p>
+                <a href="#khoa-hoc" class="inline-block px-10 py-4 text-xl font-bold bg-amber-500 text-indigo-900 rounded-full shadow-lg hover:bg-amber-400 transition duration-300 transform hover:scale-105">
+                    Khám Phá Khóa Học
+                </a>
+            </div>
+        </section>
+
+        <!-- Giới Thiệu Cơ Sở Đào Tạo Section -->
+        <section id="gioi-thieu" class="py-16 md:py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="lg:grid lg:grid-cols-2 lg:gap-12 items-center">
+                    <div class="mb-8 lg:mb-0">
+                        <h2 class="text-4xl font-bold text-gray-900 mb-4">
+                            Học Viện Coding<span class="text-amber-500">Pro</span>
+                        </h2>
+                        <p class="text-lg text-gray-600 mb-6">
+                            CodingPro là học viện hàng đầu trong việc đào tạo lập trình viên thế hệ mới. Chúng tôi cam kết mang đến môi trường học tập **thực chiến**, tập trung vào các công nghệ đang được thị trường săn đón như **React, Python và Flutter**.
+                        </p>
+                        <ul class="space-y-3 text-gray-700">
+                            <li class="flex items-start">
+                                <!-- Icon Check -->
+                                <svg class="w-6 h-6 text-indigo-500 mr-2 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                                <span class="text-base">Đội ngũ giảng viên là các chuyên gia từ các tập đoàn công nghệ lớn.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-6 h-6 text-indigo-500 mr-2 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                                <span class="text-base">Hơn 70% thời lượng khóa học là làm dự án thực tế.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-6 h-6 text-indigo-500 mr-2 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                                <span class="text-base">Hỗ trợ việc làm và giới thiệu thực tập sau khi tốt nghiệp.</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <!-- Placeholder cho hình ảnh -->
+                    <div class="h-64 md:h-96 bg-gray-200 rounded-xl shadow-lg overflow-hidden flex items-center justify-center">
+                        <img src="https://placehold.co/800x600/6366F1/FFFFFF?text=Kh%C3%B4ng+Gian+%C4%90%C3%A0o+T%E1%BA%A1o" alt="Hình ảnh cơ sở đào tạo" class="object-cover w-full h-full">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Course List Section -->
+        <section id="khoa-hoc" class="py-16 md:py-20 bg-gray-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-bold text-center text-gray-900 mb-12">
+                    Các Khóa Học Tiêu Biểu
+                </h2>
+                
+                <div id="course-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Course Cards will be dynamically inserted here -->
+                </div>
+            </div>
+        </section>
+        
+        <!-- Call to Action Footer Section -->
+        <section class="bg-indigo-600 text-white py-16 mt-12">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h3 class="text-3xl font-bold mb-4">Bạn đã sẵn sàng để học hỏi và phát triển chưa?</h3>
+                <p class="text-lg mb-8 opacity-90">Tham gia cùng hàng nghìn học viên đang thay đổi cuộc sống của họ.</p>
+                <a href="#" class="inline-block px-8 py-3 text-lg font-bold bg-white text-indigo-700 rounded-lg shadow-xl hover:bg-gray-100 transition duration-300 transform hover:scale-105">
+                    Đăng Ký Ngay
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Course Details Modal -->
+    <div id="course-details-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-gray-900 bg-opacity-75 transition-opacity duration-300" onclick="hideModal()">
+        <div class="bg-white rounded-xl shadow-2xl max-w-2xl w-full mx-4 my-8 md:mx-auto overflow-hidden transform transition-all duration-300 scale-90" onclick="event.stopPropagation()">
+            <!-- Modal Header -->
+            <div class="p-6 border-b border-gray-100 flex justify-between items-center bg-indigo-50">
+                <h3 id="modal-title" class="text-2xl font-bold text-indigo-800"></h3>
+                <button onclick="hideModal()" class="text-gray-500 hover:text-gray-800 transition">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                </button>
+            </div>
+            
+            <!-- Modal Body -->
+            <div class="p-6 max-h-[30rem] overflow-y-auto">
+                <p id="modal-description" class="text-gray-700 mb-6 text-lg"></p>
+                
+                <div class="grid grid-cols-3 gap-4 border-y border-gray-200 py-4 mb-6">
+                    <div class="text-center">
+                        <p class="text-xs font-semibold uppercase text-gray-500">Cấp độ</p>
+                        <p id="modal-level" class="font-bold text-lg text-indigo-600"></p>
+                    </div>
+                    <div class="text-center">
+                        <p class="text-xs font-semibold uppercase text-gray-500">Thời lượng</p>
+                        <p id="modal-duration" class="font-bold text-lg text-indigo-600"></p>
+                    </div>
+                    <div class="text-center">
+                        <p class="text-xs font-semibold uppercase text-gray-500">Học phí</p>
+                        <p id="modal-price" class="font-extrabold text-2xl text-amber-600"></p>
+                    </div>
+                </div>
+
+
+                <h4 class="text-xl font-bold text-gray-800 border-b pb-2 mb-4 flex items-center">
+                    <svg class="w-5 h-5 text-indigo-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 21h7a2 2 0 002-2V9a2 2 0 00-2-2h-7m0 0l-3-3m3 3l3-3m-3 3v13"></path></svg>
+                    Nội dung Khóa học Rút gọn
+                </h4>
+                <ul id="modal-details" class="space-y-3 list-disc pl-5 text-gray-700">
+                    <!-- Lesson details will be here -->
+                </ul>
+            </div>
+
+            <!-- Modal Footer -->
+            <div class="p-6 border-t border-gray-100 flex justify-end">
+                 <button onclick="hideModal()" class="px-6 py-2 bg-indigo-600 text-white font-bold rounded-lg hover:bg-indigo-700 transition duration-150 shadow-md transform hover:scale-105">
+                    Đóng
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p>&copy; 2024 CodingPro. Bảo lưu mọi quyền.</p>
+            <div class="mt-2 space-x-4">
+                <a href="#" class="text-gray-400 hover:text-white transition duration-150">Chính sách Bảo mật</a>
+                <a href="#" class="text-gray-400 hover:text-white transition duration-150">Điều khoản Dịch vụ</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript để chèn dữ liệu khóa học mẫu và xử lý Modal -->
+    <script>
+        // Dữ liệu mẫu các khóa học (tiếng Việt) - Đã thêm chi tiết buổi học
+        const courses = [
+            {
+                name: "Khóa học Python Toàn diện",
+                description: "Học Python từ cơ bản đến nâng cao, ứng dụng vào phát triển web và phân tích dữ liệu. Bắt đầu sự nghiệp của bạn!",
+                duration: "60 giờ học",
+                level: "Cơ bản",
+                price: "4.999.000 VNĐ",
+                iconClass: "bg-indigo-100 text-indigo-600",
+                details: [
+                    "Module 1: Căn bản Python, Biến, Hàm và Cấu trúc dữ liệu.",
+                    "Module 2: Lập trình hướng đối tượng (OOP), Xử lý lỗi và File I/O.",
+                    "Module 3: Giới thiệu Web Development với Flask, xây dựng API đầu tiên.",
+                    "Module 4: Phân tích dữ liệu cơ bản với Pandas và NumPy, Trực quan hóa."
+                ]
+            },
+            {
+                name: "Lập trình Web Frontend (React & Tailwind)",
+                description: "Xây dựng giao diện người dùng hiện đại và đáp ứng bằng React, kết hợp styling chuyên nghiệp với Tailwind CSS.",
+                duration: "80 giờ học",
+                level: "Trung cấp",
+                price: "6.750.000 VNĐ",
+                iconClass: "bg-teal-100 text-teal-600",
+                details: [
+                    "Module 1: JavaScript ES6+ nâng cao và Git flow chuyên nghiệp.",
+                    "Module 2: Xây dựng UI/UX với Component, Props và Styling (Tailwind).",
+                    "Module 3: Quản lý State với useState, useEffect, Context API/Redux.",
+                    "Module 4: React Router, Tối ưu hóa hiệu suất và Deployment."
+                ]
+            },
+            {
+                name: "Nhập môn Khoa học Dữ liệu với R",
+                description: "Giới thiệu về khoa học dữ liệu, thống kê, và trực quan hóa dữ liệu sử dụng ngôn ngữ lập trình R.",
+                duration: "45 giờ học",
+                level: "Cơ bản",
+                price: "3.500.000 VNĐ",
+                iconClass: "bg-amber-100 text-amber-600",
+                details: [
+                    "Module 1: Căn bản R và môi trường RStudio.",
+                    "Module 2: Thống kê mô tả và Thống kê suy luận cơ bản.",
+                    "Module 3: Xử lý và làm sạch dữ liệu (Data Wrangling).",
+                    "Module 4: Trực quan hóa dữ liệu hiệu quả với ggplot2."
+                ]
+            },
+            {
+                name: "Phát triển Ứng dụng Di động (Flutter)",
+                description: "Tạo ứng dụng đa nền tảng (iOS & Android) từ một codebase duy nhất bằng framework Flutter của Google.",
+                duration: "75 giờ học",
+                level: "Trung cấp",
+                price: "5.500.000 VNĐ",
+                iconClass: "bg-rose-100 text-rose-600",
+                details: [
+                    "Module 1: Ngôn ngữ Dart và các widget cơ bản trong Flutter.",
+                    "Module 2: Xây dựng giao diện (UI) và quản lý State đơn giản.",
+                    "Module 3: Tương tác với API và xử lý dữ liệu bất đồng bộ.",
+                    "Module 4: Triển khai ứng dụng lên App Store và Google Play."
+                ]
+            }
+        ];
+
+        // --- XỬ LÝ MODAL ---
+
+        const modal = document.getElementById('course-details-modal');
+        const modalTitle = document.getElementById('modal-title');
+        const modalDescription = document.getElementById('modal-description');
+        const modalLevel = document.getElementById('modal-level');
+        const modalDuration = document.getElementById('modal-duration');
+        const modalPrice = document.getElementById('modal-price');
+        const modalDetails = document.getElementById('modal-details');
+
+        function showModal() {
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.style.overflow = 'hidden'; // Ngăn cuộn nền
+        }
+
+        function hideModal() {
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            document.body.style.overflow = ''; // Cho phép cuộn lại
+        }
+
+        function showCourseDetails(index) {
+            const course = courses[index];
+            if (!course) return; // Bảo vệ nếu index không hợp lệ
+
+            // Cập nhật thông tin cơ bản
+            modalTitle.textContent = course.name;
+            modalDescription.textContent = course.description;
+            modalLevel.textContent = course.level;
+            modalDuration.textContent = course.duration;
+            modalPrice.textContent = course.price;
+
+            // Cập nhật nội dung khóa học rút gọn
+            modalDetails.innerHTML = course.details.map(detail => `
+                <li class="flex items-start">
+                    <span class="text-indigo-500 mr-2 flex-shrink-0">•</span>
+                    <span>${detail}</span>
+                </li>
+            `).join('');
+
+            showModal();
+        }
+
+        // --- XỬ LÝ GENERATING CARD VÀ DROPDOWN ---
+
+        // Hàm tạo card khóa học (Cập nhật để gọi showCourseDetails)
+        function createCourseCard(course, index) {
+            return `
+                <div id="course-${index}" class="bg-white rounded-xl shadow-lg hover:shadow-2xl transition duration-300 overflow-hidden border border-gray-100 p-6 flex flex-col">
+                    <div class="flex items-center mb-4">
+                        <!-- Icon Placeholder (Sử dụng SVG đơn giản) -->
+                        <div class="p-3 rounded-full ${course.iconClass} mr-4">
+                             <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
+                        </div>
+                        <span class="text-sm font-semibold uppercase text-gray-500">${course.level}</span>
+                    </div>
+
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3">${course.name}</h3>
+                    <p class="text-gray-600 mb-4 flex-grow">${course.description}</p>
+                    
+                    <div class="flex justify-between items-center text-sm font-medium text-gray-700 mb-4 border-t border-b border-gray-100 py-3">
+                        <div class="flex items-center">
+                             <!-- Icon Đồng hồ -->
+                             <svg class="w-5 h-5 text-indigo-500 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            <span>${course.duration}</span>
+                        </div>
+                        <div class="font-extrabold text-lg text-indigo-600">
+                            ${course.price}
+                        </div>
+                    </div>
+
+                    <button onclick="showCourseDetails(${index})" class="w-full mt-auto py-3 bg-indigo-600 text-white font-bold rounded-lg hover:bg-indigo-700 transition duration-150 transform hover:scale-105 shadow-md">
+                        Xem Chi Tiết
+                    </button>
+                </div>
+            `;
+        }
+
+        // Hàm tạo item cho menu thả xuống
+        function createDropdownItem(course, index) {
+            return `
+                <a href="#course-${index}" class="block px-4 py-2 text-gray-700 hover:bg-indigo-50 hover:text-indigo-600 transition duration-150 whitespace-nowrap">
+                    ${course.name}
+                </a>
+            `;
+        }
+
+        // Chèn các card và menu dropdown vào DOM
+        window.onload = function() {
+            const container = document.getElementById('course-container');
+            const dropdown = document.getElementById('course-dropdown-menu');
+
+            if (container) {
+                // 1. Chèn Course Cards vào phần chính (sử dụng index cho ID)
+                container.innerHTML = courses.map(createCourseCard).join('');
+            }
+
+            if (dropdown) {
+                // 2. Chèn Dropdown Items
+                dropdown.innerHTML = courses.map(createDropdownItem).join('');
+
+                // Thêm một link "Xem tất cả"
+                dropdown.innerHTML += `
+                    <div class="border-t border-gray-100 my-1"></div>
+                    <a href="#khoa-hoc" class="block px-4 py-2 text-sm font-bold text-indigo-600 hover:bg-indigo-50 transition duration-150">
+                        ➡️ Xem tất cả khóa học
+                    </a>
+                `;
+            }
+        };
+
+    </script>
+</body>
+</html>
